@@ -1,0 +1,23 @@
+*{
+    padding:5px;
+    margin:0;
+    border: none;
+    box-sizing: border-box;
+    font-size: large;
+}
+.caixa{
+
+    
+}
+.flex{
+    display: flex;
+    background-color: aliceblue;
+    width: 100px;
+}
+.buttons{
+    display:flex;
+    gap:10px;
+}
+button{
+    padding: 10px;
+}
